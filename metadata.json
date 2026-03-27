@@ -1,0 +1,5 @@
+{
+  "name": "Adolat AI - O'zbekiston Huquqiy Ekotizimi",
+  "description": "O'zbekiston qonunchiligi asosida hujjatlarni tahlil qilish, shartnoma xatolarini aniqlash va huquqiy hujjatlar yaratish uchun ilg'or AI yordamchisi.",
+  "requestFramePermissions": ["microphone"]
+}
